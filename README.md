@@ -16,11 +16,7 @@ S. No.	Item	Range	Quantity
 Zener diode – The diodes, which are designed to operate in the breakdown region. The other name is avalanche diode. There are two types of breakdown in these diodes, namely avalanche and Zener breakdown. In avalanche breakdown, the conduction in reverse bias is due to avalanche multiplication of charge carriers. In Zener diode, breakdown is due to direct rupture of covalent bonds because of strong electric field. The actual intensity of the electric field strength that produces Zener breakdown voltage determines the breakdown voltage.
 
 # Circuit diagram (forward and reverse bias)
-<img width="592" height="622" alt="image" src="https://github.com/user-attachments/assets/ef61e1c2-e06e-485e-b5cb-f8987d51f5f7" />
-
-
-# Simulation reference
-<img width="1096" height="780" alt="image" src="https://github.com/user-attachments/assets/35b50385-2c61-4a3f-a19e-18a1681b6f98" />
+<img width="1044" height="1333" alt="WhatsApp Image 2026-12-10 at 08 22 00 (5)" src="https://github.com/user-attachments/assets/68ebbcf1-7270-4995-a240-8be38d0d8d6f" />
 
 # Procedure
 # A. Forward Bias
@@ -40,16 +36,16 @@ Zener diode – The diodes, which are designed to operate in the breakdown regio
 7.	The reverse conduction region is extended to meet at a point. The value at this point is Vrb.
 
 # Observation Table
-<img width="540" height="617" alt="image" src="https://github.com/user-attachments/assets/3db3367b-9821-4345-a8db-8a0da2167c4e" />
+<img width="1245" height="1600" alt="WhatsApp Image 2026-12-10 at 08 22 00 (3)" src="https://github.com/user-attachments/assets/d53b011e-d488-4dc5-9e91-19f9c6fe5984" />
+
 			
 			
 # Formula
-<img width="423" height="225" alt="image" src="https://github.com/user-attachments/assets/38628aca-c131-4589-9d5b-30f94c0351c1" />
+<img width="1234" height="1600" alt="WhatsApp Image 2026-12-10 at 08 22 00 (1)" src="https://github.com/user-attachments/assets/0677793f-561f-4df4-8b09-40ddc5e64a33" />
 
-
-# Calculation
-<img width="361" height="577" alt="image" src="https://github.com/user-attachments/assets/6121e88c-d68a-461a-bc7d-b57374eca870" />
 
 
 # Result
+<img width="1238" height="1599" alt="WhatsApp Image 2026-12-10 at 08 22 00" src="https://github.com/user-attachments/assets/4b139d3c-949f-4a9d-9473-0527375a956a" />
+
 Thus the Zener diode characteristics were studied.
